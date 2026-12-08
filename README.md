@@ -1,5 +1,14 @@
 # WordPress Docker Starter Kit (Nginx + PHP-FPM Edition)
 
+> **Status: Archived (2026)**
+>
+> - **Alasan:** varian Nginx + PHP-FPM dari `docker-wp-starter`, hasil eksperimen satu malam, tidak dilanjutkan.
+> - **Dibuat:** 2026
+> - **Asal:** salinan [erzawansyah/docker-wp-starter](https://github.com/erzawansyah/docker-wp-starter) (juga diarsipkan).
+> - **Bug yang diketahui:** `wp-auto-install` berjalan sebagai UID 33, sedangkan image `wordpress:fpm-alpine` memakai UID 82; di host Linux, perintah WP-CLI yang menulis file bisa gagal. `wp-reset.*` juga tidak menghapus named volume database.
+>
+> Repo ini hanya disimpan sebagai riwayat. Tidak dirawat.
+
 A **100% automated, high-performance** WordPress Docker Compose starter kit powered by **Nginx (Alpine) + WordPress PHP-FPM (Alpine)**.
 
 Simply configure `.env` and run `docker compose up -d`. The system inside Docker automatically handles database health checks, file initialization, Nginx FastCGI routing, and WordPress installation via WP-CLI!
